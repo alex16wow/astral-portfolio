@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_2" data-name="Слой 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 719.6 123.02">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f9363d;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: url(#_Безымянный_градиент_2);
+      }
+
+      .cls-4 {
+        fill: url(#_Безымянный_градиент);
+      }
+
+      .cls-5 {
+        fill: url(#_Безымянный_градиент_3);
+      }
+    </style>
+    <linearGradient id="_Безымянный_градиент" data-name="Безымянный градиент" x1="-233.2" y1="823.89" x2="-232.43" y2="823.12" gradientTransform="translate(37312.18 71678.67) scale(160 -87)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff4a57"/>
+      <stop offset="1" stop-color="#f0202f"/>
+    </linearGradient>
+    <linearGradient id="_Безымянный_градиент_2" data-name="Безымянный градиент 2" x1="-233.2" y1="823.5" x2="-232.43" y2="822.74" gradientTransform="translate(37312.18 121885.58) scale(160 -148)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f22c3b"/>
+      <stop offset="1" stop-color="#d01525"/>
+    </linearGradient>
+    <linearGradient id="_Безымянный_градиент_3" data-name="Безымянный градиент 3" x1="-45.2" y1="233.97" x2="131.62" y2="57.15" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#db1c2c"/>
+      <stop offset="1" stop-color="#a80a18"/>
+    </linearGradient>
+  </defs>
+  <g id="_Слой_1-2" data-name="Слой 1">
+    <g>
+      <path class="cls-4" d="M0,0h123.02L0,66.89V0Z"/>
+      <path class="cls-3" d="M0,73.81L123.02,6.92v46.9L0,120.72v-46.9Z"/>
+      <polygon class="cls-5" points="123.02 60.74 123.02 123.02 8.48 123.02 123.02 60.74"/>
+      <path class="cls-2" d="M235.91,99.52h-42.03l-6.63,18.99h-27.02L198.83,14.26h32.05l38.61,104.25h-27.02l-6.56-18.99ZM200.57,80.18h28.56l-14.24-41.48-14.31,41.48Z"/>
+      <path class="cls-2" d="M285.82,14.26h26.88v83.93h47.2v20.32h-74.08V14.26Z"/>
+      <path class="cls-2" d="M379.44,14.26h72.55v20.32h-45.67v19.41h42.94v20.32h-42.94v23.88h47.2v20.32h-74.08V14.26Z"/>
+      <path class="cls-2" d="M537.72,65.3l36.17,53.21h-28l-24.37-35.61-24.16,35.61h-28.14l36.17-53.21-34.77-51.04h28.07l22.83,33.59,22.76-33.59h28.21l-34.77,51.04Z"/>
+      <g transform="translate(-133.9 0)"><path class="cls-2" d="M747.13,14.26h29.4l23.74,37.15,23.74-37.15h29.47l-39.73,60.33v43.92h-26.88v-43.92l-39.73-60.33Z"/></g>
+    </g>
+  </g>
+</svg>

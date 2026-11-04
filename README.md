@@ -1,4 +1,4 @@
-# Astral Portfolio
+# ALEX Y Portfolio
 
 Interactive portfolio for UI/UX and visual design, built with Three.js and GSAP.
 

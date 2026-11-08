@@ -167,6 +167,13 @@ html.fine,html.fine *{cursor:none!important}
 #close:hover{border-color:var(--ink);background:rgba(20,23,27,.55)}
 #v-name{width:clamp(76px,6vw,104px);margin:0 auto 26px}
 #v-bar{width:clamp(130px,11vw,190px);margin:0 auto}
+/* Desktop detail preview: keep copy compact and clear of the header. */
+@media (min-width:761px){
+  #detail{width:min(33vw,560px);max-height:calc(100dvh - 180px);overflow-y:auto;gap:clamp(18px,1.25vw,26px);scrollbar-width:thin}
+  #d-title{font-size:clamp(60px,5.2vw,104px);line-height:.98}
+  #d-tags{font-size:clamp(12px,.8vw,15px);line-height:1.6}
+  #d-text{font-size:clamp(14px,.95vw,18px);line-height:1.6;max-width:46ch}
+}
 </style>
 
 <canvas id="gl" tabindex="0" aria-label="Portfolio scene. Use left and right arrows to rotate, Enter to open a work."></canvas>

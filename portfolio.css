@@ -1,0 +1,69 @@
+#slogan{font-size:min(5.1vw,126px);top:12%;text-shadow:0 3px 22px #10111366}
+#byline,#hint,#tools{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font:500 11px var(--mono);letter-spacing:.14em;text-shadow:0 1px 5px #000}
+#byline{top:8%}
+#tools{left:2.5%;transform:none;bottom:3%;display:flex;gap:8px}
+.utility{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 15px;background:#101216bb;color:white;border:1px solid #ffffff55;letter-spacing:.08em;cursor:pointer;font:500 12px var(--mono);text-decoration:none}
+.utility:hover,.utility[aria-pressed=true]{background:#ac1826}
+#f-sub{font-size:12px;letter-spacing:.11em;color:#eef1f3;line-height:1.4}
+#front{top:71%}
+#hint{bottom:9%;font-size:10px}
+.focused :is(#tools,#hint,#byline),.basic :is(#gl,#front,#rotor,#detail,#sound,#hint,#open-current){display:none}
+#read{align-self:flex-start;justify-self:start}
+#peek{position:fixed;top:69%;left:50%;width:min(35vh,27vw);background:#101216;border:1px solid;transform:translate(-50%,10px);opacity:0;transition:.24s;pointer-events:none}
+#peek.visible{opacity:1;transform:translate(-50%,0)}
+#peek img{width:100%;display:block}
+#peek span{display:block;font:11px var(--mono);padding:9px;text-align:center}
+html.fine #panel,html.fine #panel *{cursor:auto!important}
+html.fine #panel :is(button,a,a *){cursor:pointer!important}
+#panel{box-sizing:border-box;width:min(1100px,94vw);max-height:92dvh;background:#15181cf7;border:1px solid #ffffff3b;padding:0 clamp(16px,4vw,60px) 40px;color:white;overscroll-behavior:contain;scrollbar-width:thin}
+#panel::backdrop{background:#07090bd9;backdrop-filter:blur(10px)}
+.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid #ffffff35;padding:12px 0}
+.bar{position:sticky;top:0;background:#15181c;z-index:1;font-size:12px;letter-spacing:.1em}
+.bar span:before{content:"";display:inline-block;width:9px;height:9px;background:#fc3042;margin-right:10px}
+#heading{font:700 clamp(38px,6vw,84px)/1 'League Spartan',sans-serif;letter-spacing:-.05em;margin:32px 0 18px}
+#panel h3{margin:32px 0 12px;font:500 14px var(--mono);letter-spacing:.09em;text-transform:uppercase;color:#ff7b85}
+#panel p{font:clamp(16px,1.4vw,20px)/1.6 Inter,sans-serif;color:#d7dce2;max-width:65ch}
+#panel a{color:white}
+#content>.utility{margin:12px 0}
+.tiles{display:grid;gap:24px;grid-template-columns:1fr 1fr;margin:24px 0}
+.tiles a{display:grid;gap:9px;text-decoration:none;font-size:12px}
+.tiles strong{font:700 22px 'League Spartan',sans-serif;margin-top:6px}
+.tiles span{color:#b5bac3}
+.tiles img,.screens img{width:100%;height:auto;display:block}
+.tiles a:hover img{outline:2px solid var(--tone)}
+.screens,.swatches{display:flex;align-items:center;gap:2%;margin:22px 0}
+.screens img:has(+img){width:78%}
+.screens img+img{width:20%}
+.swatches span{border-top:26px solid;padding-top:8px;width:110px;font-size:12px}
+:focus-visible,#gl:focus-visible{outline:2px solid white!important;outline-offset:3px}
+@media(max-width:760px){
+ #tools{top:calc(54px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);bottom:auto}
+ #tools button{font-size:10px;padding:0 10px}
+ #slogan{top:16%;font-size:min(10vw,5vh)}
+ #byline{top:13%;font-size:10px}
+ #front{top:auto;bottom:12%}
+ #detail{max-height:52dvh;overflow:auto;gap:9px}
+ #back,#d-foot{margin:0}
+ #f-sub{font-size:11px}
+ .tiles{grid-template-columns:1fr}
+ .row a{font-size:12px}
+ #panel .utility{padding:0 9px;font-size:11px}
+ #hint{bottom:8.5%}
+}
+@media(max-height:740px){
+ #byline,#hint{display:none}
+ #slogan{top:max(106px,15%);font-size:min(7vw,6vh)}
+ #detail{max-height:70dvh;overflow:auto}
+ #f-go{padding-block:12px}
+}
+@media(max-height:540px){
+ #slogan,#f-sub,#peek{display:none}
+ #front{top:auto;bottom:14%}
+ #tools{top:auto;bottom:1%;left:1%;transform:none}
+ #tools button{padding:0 5px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+.basic #tools{top:50%;bottom:auto;left:50%;transform:translate(-50%,-50%)}
+.basic #byline{display:none}
+@media(max-width:760px) and (min-height:741px){#byline{top:max(13%,calc(106px + env(safe-area-inset-top)))}#slogan{top:max(16%,calc(128px + env(safe-area-inset-top)))}}
+@media(max-width:760px) and (max-height:740px){#slogan{top:calc(105px + env(safe-area-inset-top))}}
